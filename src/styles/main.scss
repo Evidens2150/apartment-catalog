@@ -1,0 +1,39 @@
+@font-face {
+  font-family: 'PT Root UI';
+  src: url('/public/fonts/pt-root-ui_regular.woff2') format('woff2'),
+        url('/public/fonts/pt-root-ui_regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: 'PT Root UI', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  color: #0B1739;
+
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+body * {
+  box-sizing: border-box;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
